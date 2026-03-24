@@ -1,0 +1,116 @@
+{
+  "countries": [
+    {
+      "name": "india",
+      "states": [
+        {
+          "name": "kerala",
+          "districts": [
+            {
+              "name": "alappuzha",
+              "wards": [
+                {
+                  "name": "ward1",
+                  "users": [
+                    "roy",
+                    "akhil",
+                    "royal"
+                  ]
+                },
+                {
+                  "name": "ward2",
+                  "users": [
+                    "roy",
+                    "joy",
+                    "khan"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "ernakulam",
+              "wards": [
+                {
+                  "name": "ward1",
+                  "users": []
+                },
+                {
+                  "name": "ward2",
+                  "users": [
+                    "roy"
+                  ]
+                },
+                {
+                  "name": "ward3",
+                  "users": [
+                    "adwaith"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "tamilnadu",
+          "districts": [
+            {
+              "name": "ernakulam",
+              "wards": [
+                {
+                  "name": "ward9",
+                  "users": [
+                    "roy"
+                  ]
+                },
+                {
+                  "name": "ward10",
+                  "users": []
+                }
+              ]
+            },
+            {
+              "name": "coimbatore",
+              "wards": [
+                {
+                  "name": "ward1",
+                  "users": [
+                    "adithyan"
+                  ]
+                },
+                {
+                  "name": "ward2",
+                  "users": [
+                    "sharon"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "china",
+      "states": [
+        {
+          "name": "guangdong",
+          "districts": [
+            {
+              "name": "shenzhen",
+              "wards": [
+                {
+                  "name": "ward1",
+                  "users": []
+                },
+                {
+                  "name": "ward8",
+                  "users": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
